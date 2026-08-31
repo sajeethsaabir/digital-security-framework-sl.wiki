@@ -13,7 +13,7 @@
 | [Best Practices](Best-Practices) | Building a security mindset, privacy, communication |
 | [Report Cyber Incidents](Report-Incidents) | Who to contact in Sri Lanka, what information to provide |
 | [Emergency Contacts](Emergency-Contacts) | Quick-reference phone numbers and hotlines |
-| [Learning Paths](Learning-Paths) | 6 structured courses with quizzes and a certificate |
+| [Learning Paths](Learning-Paths) | 6 structured courses with quizzes |
 
 ## Quick Start
 
@@ -37,7 +37,7 @@ This is an open-source digital safety platform built from Sri Lanka's official *
 
 ## Learning Paths
 
-The framework includes **6 structured learning paths** with **32 steps** and **19 quiz questions**. Complete all paths to earn a certificate.
+The framework includes **6 structured learning paths** with **32 steps** and **19 quiz questions**.
 
 | # | Path | Difficulty | Time |
 |---|------|------------|------|

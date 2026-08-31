@@ -41,12 +41,6 @@ Beyond reading sections, the framework offers **6 structured learning paths** th
 4. **Take the quiz** — 4 multiple-choice questions per path
 5. **Pass and earn** — Score 70% or higher to pass
 
-### What Happens After You Pass
-
-- Your progress is saved (if you're signed in)
-- You can retake any quiz to improve your score
-- Complete all 6 paths to earn a certificate of completion
-
 ## Taking Quizzes
 
 Each quiz has **4 multiple-choice questions** with one correct answer.
@@ -90,7 +84,6 @@ If something is actively happening **right now**, go to the **Emergency** sectio
 You can browse all content without signing in. Signing in is required for:
 
 - **Saving your progress** on learning paths
-- **Earning certificates** when you complete all paths
 - **Interactive checklists** — checking off items you've completed
 
 To sign in, click the **Sign In** button in the top-right corner and create a free account.

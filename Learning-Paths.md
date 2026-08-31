@@ -151,10 +151,6 @@ The framework includes 6 structured learning paths that guide you through the mo
 
 **Recommended order:** Start with Path 1 (Recognize a Cyberattack), then Path 2 (Protect Your Data), then Path 3 (Prevent Threats).
 
-## Earning Your Certificate
-
-Complete all 6 paths with passing quiz scores (70%+) to earn a certificate of completion. Your certificate code will be displayed on the Certificate page.
-
 ## Related Guides
 
 - [How to Use](How-to-Use) — How to navigate the framework and take quizzes
