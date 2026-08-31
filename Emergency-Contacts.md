@@ -124,3 +124,12 @@ Remember:
 - Reporting helps prevent others from being victimized
 - Most incidents can be resolved with the right steps
 - Follow the [Responding to Cyberattacks](Responding-to-Cyberattacks) guide for detailed steps
+
+## Related Guides
+
+- [Report Incidents](Report-Incidents) — How to file a formal report with authorities
+- [Responding to Cyberattacks](Responding-to-Cyberattacks) — Step-by-step emergency response
+- [Protect Your Data](Protect-Your-Data) — Secure your accounts after an incident
+- [Prevent Threats](Prevent-Threats) — Avoid future emergencies
+- [Learning Paths](Learning-Paths) — Take the "Emergency Response" learning path
+- [Home](Home) — Back to overview

@@ -109,3 +109,11 @@ Every attack is a learning opportunity:
 - **Emergency contacts** — See [Emergency Contacts](Emergency-Contacts) for phone numbers
 - **Report the incident** — See [Report Incidents](Report-Incidents) for who to contact
 - **Learning paths** — Take the "Recognize a Cyberattack" learning path for more practice
+
+## Related Guides
+
+- [Protect Your Data](Protect-Your-Data) — Secure your accounts after an incident
+- [Prevent Threats](Prevent-Threats) — Avoid future attacks
+- [Best Practices](Best-Practices) — Build long-term security habits
+- [Learning Paths](Learning-Paths) — Take structured courses on cybersecurity
+- [Home](Home) — Back to overview

@@ -154,3 +154,14 @@ The framework includes 6 structured learning paths that guide you through the mo
 ## Earning Your Certificate
 
 Complete all 6 paths with passing quiz scores (70%+) to earn a certificate of completion. Your certificate code will be displayed on the Certificate page.
+
+## Related Guides
+
+- [How to Use](How-to-Use) — How to navigate the framework and take quizzes
+- [Responding to Cyberattacks](Responding-to-Cyberattacks) — Emergency response reference
+- [Protect Your Data](Protect-Your-Data) — Passwords, backups, encryption
+- [Prevent Threats](Prevent-Threats) — Daily habits and threat prevention
+- [Best Practices](Best-Practices) — Security mindset and privacy
+- [Report Incidents](Report-Incidents) — Sri Lankan authorities and reporting
+- [Emergency Contacts](Emergency-Contacts) — Phone numbers and quick actions
+- [Home](Home) — Back to overview

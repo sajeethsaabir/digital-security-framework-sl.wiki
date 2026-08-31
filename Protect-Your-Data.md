@@ -118,3 +118,12 @@ Converting data into a code that only authorized people can read. Even if someon
 - **Check app permissions** — Revoke access for apps you don't use
 - **Disable location tagging** — Don't broadcast where you are
 - **Think before sharing** — Could this information be used against you?
+
+## Related Guides
+
+- [Responding to Cyberattacks](Responding-to-Cyberattacks) — What to do if your data is compromised
+- [Prevent Threats](Prevent-Threats) — Avoid threats before they happen
+- [Best Practices](Best-Practices) — Build a security mindset
+- [Emergency Contacts](Emergency-Contacts) — Phone numbers for emergencies
+- [Learning Paths](Learning-Paths) — Take the "Protect Your Data" learning path
+- [Home](Home) — Back to overview

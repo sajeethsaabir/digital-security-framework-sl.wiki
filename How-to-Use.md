@@ -100,3 +100,14 @@ To sign in, click the **Sign In** button in the top-right corner and create a fr
 - **Sidebar** — Expand sections and subsections to jump to specific topics
 - **Search** — Type in the search bar to find content across all sections
 - **Header** — Quick links to Learning Center, Emergency, Glossary, and Resources
+
+## Related Guides
+
+- [Learning Paths](Learning-Paths) — All 6 paths with details and activities
+- [Responding to Cyberattacks](Responding-to-Cyberattacks) — What to do when something happens
+- [Protect Your Data](Protect-Your-Data) — Passwords, backups, encryption
+- [Prevent Threats](Prevent-Threats) — Daily habits and threat prevention
+- [Best Practices](Best-Practices) — Security mindset and privacy
+- [Report Incidents](Report-Incidents) — Sri Lankan authorities and reporting
+- [Emergency Contacts](Emergency-Contacts) — Phone numbers and quick actions
+- [Home](Home) — Back to overview

@@ -100,3 +100,12 @@ If the worst happens, resilience means you can recover:
 - Use platforms with end-to-end encryption (Signal, Zoom with E2EE enabled)
 - Don't share meeting links publicly
 - Use waiting rooms to control who joins
+
+## Related Guides
+
+- [Protect Your Data](Protect-Your-Data) — Passwords, backups, encryption, mobile safety
+- [Prevent Threats](Prevent-Threats) — Daily habits, email safety, safe browsing
+- [Responding to Cyberattacks](Responding-to-Cyberattacks) — Emergency response steps
+- [Emergency Contacts](Emergency-Contacts) — Phone numbers for emergencies
+- [Learning Paths](Learning-Paths) — Take the "Digital Safety Best Practices" learning path
+- [Home](Home) — Back to overview

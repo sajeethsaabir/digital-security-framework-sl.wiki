@@ -128,3 +128,12 @@ After reporting and recovery:
 - Implement the security measures from [Prevent Threats](Prevent-Threats)
 - Share your experience (without sensitive details) to help others
 - Consider it a learning opportunity
+
+## Related Guides
+
+- [Emergency Contacts](Emergency-Contacts) — Quick-reference phone numbers
+- [Responding to Cyberattacks](Responding-to-Cyberattacks) — Immediate response steps
+- [Protect Your Data](Protect-Your-Data) — Secure your accounts after reporting
+- [Prevent Threats](Prevent-Threats) — Avoid future incidents
+- [Learning Paths](Learning-Paths) — Take the "Report Cyber Incidents" learning path
+- [Home](Home) — Back to overview

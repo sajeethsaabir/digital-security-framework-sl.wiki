@@ -145,3 +145,12 @@ Every day, take these simple steps:
 - **Monitor activity** — Check in regularly without being invasive
 - **Teach critical thinking** — Not everything online is true
 - **Report concerns** — If your child encounters something disturbing
+
+## Related Guides
+
+- [Protect Your Data](Protect-Your-Data) — Secure your passwords, backups, and devices
+- [Best Practices](Best-Practices) — Build a security mindset for daily life
+- [Responding to Cyberattacks](Responding-to-Cyberattacks) — What to do if prevention fails
+- [Emergency Contacts](Emergency-Contacts) — Phone numbers for emergencies
+- [Learning Paths](Learning-Paths) — Take the "Prevent Cyber Threats" learning path
+- [Home](Home) — Back to overview
